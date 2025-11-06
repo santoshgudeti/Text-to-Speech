@@ -1,0 +1,4 @@
+# This file ensures the audio directory is tracked in git
+# Generated audio files will be stored here
+*.wav
+*.mp3
